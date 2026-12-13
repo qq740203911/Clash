@@ -13,21 +13,21 @@ skip-proxy = 360buyimg.com
 
 [Remote Rule]
 # 引入外部去广告分流规则
-https://raw.githubusercontent.com/ALLG999/newcloud/refs/heads/master/FQFL.list, tag=番茄分流, policy=REJECT, enabled=true
-https://raw.githubusercontent.com/EAlyce/conf/main/Rule/FQNovelAdvertising.list, tag=番茄去广告, policy=REJECT, enabled=true
+https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQFL.list, tag=番茄分流, policy=REJECT, enabled=true
+https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQNovelAdvertising.list, tag=番茄去广告, policy=REJECT, enabled=true
 
 [Script]
 # VIP 信息伪装(没用)
 //http-response ^https?:\/\/.*\/(user\/vip_info|vip\/user_info).* script-path=https://raw.githubusercontent.com/ALLG999/newcloud/refs/heads/master/FQBDHY.js, requires-body=true, tag=VIP伪装
 
 # Pangolin SDK 广告分析拦截
-http-response ^https:\/\/api-access\.pangolin-sdk-toutiao\.com\/.* script-path=https://raw.githubusercontent.com/ALLG999/newcloud/refs/heads/master/FQXSHY.JS, requires-body=true, tag=Pangolin广告分析
+http-response ^https:\/\/api-access\.pangolin-sdk-toutiao\.com\/.* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQXSHY.JS, requires-body=true, tag=Pangolin广告分析
 
 # 抖音类推荐广告拦截
-http-response ^https:\/\/(\.pangolin-sdk-toutiao|.*douyin.*|\.snssdk|pglstatp-toutiao)\.com\/(search|recommend|feed).* script-path=https://raw.githubusercontent.com/ALLG999/newcloud/refs/heads/master/DYZB.js, requires-body=true, tag=抖音推荐广告
+http-response ^https:\/\/(\.pangolin-sdk-toutiao|.*douyin.*|\.snssdk|pglstatp-toutiao)\.com\/(search|recommend|feed).* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/DYZB.js, requires-body=true, tag=抖音推荐广告
 
 # 请求头处理脚本（可用于去除不必要的参数）
-http-request ^https?:\/\/.*\.zijieapi.*\.com.* script-path=https://raw.githubusercontent.com/ALLG999/newcloud/refs/heads/master/FQLJ.js, requires-headers=true, tag=请求头处理
+http-request ^https?:\/\/.*\.zijieapi.*\.com.* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQLJ.js, requires-headers=true, tag=请求头处理
 
 [Rewrite]
 # 通用广告请求重定向为空响应
