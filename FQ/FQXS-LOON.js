@@ -27,7 +27,8 @@ http-response ^https:\/\/api-access\.pangolin-sdk-toutiao\.com\/.* script-path=h
 http-response ^https:\/\/(\.pangolin-sdk-toutiao|.*douyin.*|\.snssdk|pglstatp-toutiao)\.com\/(search|recommend|feed).* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/DYZB.js, requires-body=true, tag=抖音推荐广告
 
 # 请求头处理脚本（可用于去除不必要的参数）
-http-request ^https?:\/\/.*\.zijieapi.*\.com.* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQLJ.js, requires-headers=true, tag=请求头处理
+# http-request ^https?:\/\/.*\.zijieapi.*\.com.* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQLJ.js, requires-headers=true, tag=请求头处理
+http-request ^https?:\/\/.*\.zijieapi.*\.com.* script-path=https://raw.githubusercontent.com/qq740203911/Clash/main/FQ/FQLJ.js, requires-body=true, tag=请求头处理
 
 [Rewrite]
 # 通用广告请求重定向为空响应
